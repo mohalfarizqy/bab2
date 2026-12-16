@@ -23,7 +23,8 @@ n_1 = len(vote) - 1
 
 print(f"Fitted values otomatis: \n{res.fittedvalues}\n\n")
 print(f"Fitted values manual: \n{fitted}\n\n")
-print(f"R-squared: {var_yhat/var_y}\n\n")
+print(f"R-squared: {var_yhat/var_y}")
+print(f"R2 lainnya: ({1 - (var_uhat * n_1)/(var_y * n_1)})\n\n")
 print(f"SST ({var_y * n_1}), SSE ({var_yhat * n_1}), dan SSR({var_uhat * n_1})")
 
 # INFO: Membuktikan property OLS
